@@ -1,7 +1,8 @@
 <header class="intro">
-  <div><span class="eyebrow">ЛАБОРАТОРНА РОБОТА №13 · FULL-STACK</span>
-    <h1>Акустична варта</h1><p>Керування навчальними акустичними сенсорами</p></div>
-  <span class="demo-label">Демонстраційні дані</span>
+  <div>
+    <h1>Акустична варта</h1>
+    <p>Керування акустичними датчиками міста</p>
+  </div>
 </header>
 <section class="filters panel" aria-label="Фільтри сенсорів">
   <label>Пошук <input [(ngModel)]="searchText" maxlength="100" placeholder="Назва або місто" [disabled]="busy()" (keyup.enter)="!busy() && load()"></label>

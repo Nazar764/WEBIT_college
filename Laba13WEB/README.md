@@ -31,8 +31,6 @@ lab_13/
 │   ├── requests.http
 │   ├── .env.example
 │   └── package.json
-├── screenshots/
-├── report.md
 └── README.md
 ```
 
@@ -292,10 +290,6 @@ CORS_ORIGIN=http://localhost:4200,https://acoustic-watch-lab13.onrender.com
 | Render не знаходить index.html | Root Directory та Publish Directory; результат `npm run build` |
 | Після reload /sensors — 404 | Додати Rewrite /* → /index.html |
 | Після deploy Angular звертається до localhost | Змінити environment.ts і повторити production deploy |
-
-## 12. Звіт
-
-Заповніть `report.md`: посилання на GitHub, Angular Static Site і backend Web Service, короткий опис реалізованих можливостей, результати перевірок. У `screenshots/` додайте головну сторінку, створення/редагування, фільтрацію, Dashboard, Network та Atlas. Не показуйте URI, паролі чи токени. Видаляйте тільки власні тестові документи.
 
 ## Безпека та стан перевірки
 
